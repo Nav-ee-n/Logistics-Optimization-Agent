@@ -1,0 +1,5 @@
+Depot location: Central Warehouse, Kochi.
+Standard delivery zones: Zone A (Kochi city), Zone B (Ernakulam suburbs), Zone C (Kollam).
+Vehicle capacity policy: Each standard van holds a maximum of 15 packages.
+Delivery priority rule: Orders marked "urgent" must be placed first in any route.
+Working hours: Deliveries are only scheduled between 8 AM and 6 PM.
