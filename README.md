@@ -142,5 +142,5 @@ capacity — a real, computed result from the `check_inventory` tool, not an LLM
 
 Built to demonstrate practical agentic AI engineering: real tool integration (not just an
 LLM wrapper), multi-agent coordination, RAG-style knowledge retrieval, persistent memory,
-and a genuine optimization backend — plus the real-world debugging that comes with getting
+and a genuine optimization backend — plus the real world debugging that comes with getting
 free-tier LLMs to call tools reliably.
